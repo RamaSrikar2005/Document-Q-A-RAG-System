@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Q&A System | RAG-Powered Intelligence</title>
+    <meta name="description" content="Upload PDFs and ask questions with AI-powered retrieval-augmented generation">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">📚</div>
+                <h1>Document Q&A</h1>
+            </div>
+            <p class="subtitle">Powered by Retrieval-Augmented Generation</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Upload Section -->
+            <section class="upload-section">
+                <h2>Upload Documents</h2>
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">📄</div>
+                    <p class="upload-text">Drag & drop PDF files here</p>
+                    <p class="upload-subtext">or click to browse</p>
+                    <input type="file" id="fileInput" accept=".pdf" hidden>
+                    <button class="btn btn-primary" id="browseBtn">Browse Files</button>
+                </div>
+                <div class="upload-progress" id="uploadProgress" style="display: none;">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p class="progress-text" id="progressText">Uploading...</p>
+                </div>
+            </section>
+
+            <!-- Document List -->
+            <section class="documents-section">
+                <h2>Uploaded Documents</h2>
+                <div class="documents-list" id="documentsList">
+                    <div class="empty-state">
+                        <div class="empty-icon">📭</div>
+                        <p>No documents uploaded yet</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Q&A Section -->
+            <section class="qa-section">
+                <h2>Ask Questions</h2>
+                <div class="qa-container">
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="welcome-message">
+                            <div class="welcome-icon">💡</div>
+                            <h3>Welcome to Document Q&A</h3>
+                            <p>Upload your PDF documents and ask questions. I'll provide answers based on the content with source citations.</p>
+                        </div>
+                    </div>
+                    <div class="input-container">
+                        <textarea 
+                            id="questionInput" 
+                            placeholder="Ask a question about your documents..."
+                            rows="1"
+                        ></textarea>
+                        <button class="btn btn-send" id="sendBtn">
+                            <span class="send-icon">➤</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

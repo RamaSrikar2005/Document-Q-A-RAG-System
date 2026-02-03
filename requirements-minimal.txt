@@ -1,0 +1,17 @@
+# Minimal requirements to get started quickly
+# Core dependencies
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+python-dotenv==1.0.0
+
+# PDF Processing
+pypdf==3.17.4
+
+# LangChain (install separately after)
+langchain
+langchain-openai
+langchain-community
+
+# Vector Database
+faiss-cpu
